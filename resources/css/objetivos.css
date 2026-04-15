@@ -1,0 +1,26 @@
+/* resources/css/objetivos.css */
+@reference "./app.css";
+
+/* Botón Principal */
+.btn-primary {
+    @apply bg-blue-600 text-white px-4 py-2 rounded-lg font-bold hover:bg-blue-700 shadow-lg transition;
+}
+
+/* Contenedor de Tabla */
+.table-card {
+    @apply bg-white rounded-xl shadow overflow-hidden border border-slate-200;
+}
+
+/* Cabeceras */
+.table-th {
+    @apply p-4 text-left text-xs font-bold text-slate-500 uppercase tracking-wider;
+}
+
+/* Badge de Competencia Asociada */
+.badge-competencia {
+    @apply italic text-blue-600 text-[11px] font-semibold bg-blue-50 px-2 py-1 rounded border border-blue-100;
+}
+
+/* Acciones */
+.action-edit { @apply text-amber-500 hover:text-amber-600 transition; }
+.action-delete { @apply text-red-500 hover:text-red-600 transition; }

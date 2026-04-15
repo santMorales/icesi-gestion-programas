@@ -1,0 +1,46 @@
+/* resources/css/competencias.css */
+@reference "./app.css";
+
+/* Botones y Layout */
+.btn-primary {
+    @apply bg-blue-600 text-white px-4 py-2 rounded-lg font-bold hover:bg-blue-700 shadow-lg shadow-blue-200 transition;
+}
+
+.card-container {
+    @apply bg-white rounded-xl shadow overflow-hidden border border-slate-200;
+}
+
+/* Alertas de Sesión */
+.alert-base {
+    @apply mb-4 p-4 border-l-4 flex items-center shadow-sm rounded-r-lg font-bold text-sm;
+}
+
+.alert-error {
+    @apply bg-red-100 border-red-500 text-red-700;
+}
+
+.alert-success {
+    @apply bg-green-100 border-green-500 text-green-700;
+}
+
+/* Tabla y Badges */
+.table-th {
+    @apply p-4 text-left text-xs font-bold text-slate-500 uppercase tracking-wider;
+}
+
+.badge-count {
+    @apply px-2 py-1 rounded-full text-xs font-bold;
+}
+
+.badge-blue {
+    @apply bg-blue-100 text-blue-700;
+}
+
+.badge-slate {
+    @apply bg-slate-100 text-slate-400;
+}
+
+/* Iconos de Acción */
+.action-edit { @apply text-amber-500 hover:text-amber-600 transition; }
+.action-delete { @apply text-red-500 hover:text-red-600 transition; }
+.action-disabled { @apply text-slate-300 cursor-not-allowed; }
